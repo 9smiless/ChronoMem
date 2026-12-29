@@ -1,0 +1,20 @@
+
+==================== 运行基线: B0_full_context ====================
+[B0_full_context] 入库完成: {'turns_total': 124, 'skipped_by_gate': 0, 'extracted_facts': 0, 'added': 0, 'updated': 0, 'superseded': 0, 'deleted': 0, 'noop': 0, 'write_prompt_tokens': 0, 'write_completion_tokens': 0, 'write_latency_ms': 0.0, 'write_dedup_ratio': 0.0}
+[B0_full_context] Overall=80.0% | KU=0.0% | Temp=0.0% | Abs=0.0% | AvgTok=1147.1 | RetP95=0.0ms
+
+==================== 运行基线: B1_naive_rag ====================
+[B1_naive_rag] 入库完成: {'turns_total': 124, 'skipped_by_gate': 0, 'extracted_facts': 0, 'added': 62, 'updated': 0, 'superseded': 0, 'deleted': 0, 'noop': 0, 'write_prompt_tokens': 0, 'write_completion_tokens': 0, 'write_latency_ms': 4.2, 'write_dedup_ratio': 0.0}
+[B1_naive_rag] Overall=80.0% | KU=0.0% | Temp=0.0% | Abs=0.0% | AvgTok=315.5 | RetP95=0.1ms
+
+==================== 运行基线: B2_atomic_no_reconcile ====================
+[B2_atomic_no_reconcile] 入库完成: {'turns_total': 124, 'skipped_by_gate': 0, 'extracted_facts': 61, 'added': 61, 'updated': 0, 'superseded': 0, 'deleted': 0, 'noop': 0, 'write_prompt_tokens': 22416, 'write_completion_tokens': 4987, 'write_latency_ms': 94.0, 'write_dedup_ratio': 0.0}
+[B2_atomic_no_reconcile] Overall=80.0% | KU=0.0% | Temp=0.0% | Abs=0.0% | AvgTok=715.7 | RetP95=2.61ms
+
+==================== 运行基线: B3_chronomem_pipeline ====================
+[B3_chronomem_pipeline] 入库完成: {'turns_total': 124, 'skipped_by_gate': 3, 'extracted_facts': 59, 'added': 51, 'updated': 0, 'superseded': 8, 'deleted': 0, 'noop': 0, 'write_prompt_tokens': 64216, 'write_completion_tokens': 6500, 'write_latency_ms': 140.4, 'write_dedup_ratio': 0.0242}
+[B3_chronomem_pipeline] Overall=86.7% | KU=0.0% | Temp=0.0% | Abs=0.0% | AvgTok=813.7 | RetP95=2.4ms
+
+==================== 运行基线: B4_chronomem_agentic ====================
+[B4_chronomem_agentic] 复用已构建的完整 ChronoMem 记忆库（跳过重复入库）
+[B4_chronomem_agentic] Overall=86.7% | KU=0.0% | Temp=0.0% | Abs=0.0% | AvgTok=1216.8 | RetP95=2.28ms

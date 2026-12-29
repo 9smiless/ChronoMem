@@ -1,0 +1,11 @@
+services:
+  chronomem:
+    build: .
+    container_name: chronomem-api
+    ports:
+      - "8090:8090"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
